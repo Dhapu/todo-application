@@ -1,7 +1,16 @@
 {
   "name": "todo-application",
   "version": "1.0.0",
+  "description": "A modern Angular todo application with filtering, search, due dates, priorities, dark mode, drag-and-drop reordering, and LocalStorage persistence.",
   "private": true,
+  "keywords": [
+    "angular",
+    "todo-app",
+    "typescript",
+    "localstorage",
+    "responsive-ui"
+  ],
+  "author": "Dhapu",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
